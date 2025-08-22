@@ -1,0 +1,22 @@
+{
+  "name": "youtube-mcp-server",
+  "version": "3.0.0",
+  "description": "MCP server for YouTube Data API integration with Claude (Enhanced Version)",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "test": "node test.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mvslee/youtube-mcp-server.git"
+  },
+  "keywords": ["mcp", "youtube", "api", "claude", "ai"],
+  "author": "mvslee",
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^0.5.0",
+    "axios": "^1.6.0"
+  }
+}
